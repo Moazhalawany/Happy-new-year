@@ -1,0 +1,105 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.container{
+  text-align: center;
+  z-index: 2;
+}
+
+h1{
+  margin-bottom: 30px;
+  animation: fadeDown 2s ease;
+  /* شيلنا text-shadow */
+}
+
+.message{
+  margin-top: 25px;
+  max-width: 600px;
+  font-size: 1rem;
+  line-height: 1.8;
+  opacity: 0.95;
+  /* شيلنا text-shadow */
+}
+
+/* ❤️ HEART */
+.heart-wrapper{
+  width: 220px;
+  margin: auto;
+}
+
+.heart-svg{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* أنيميشن حواف القلب بلون أحمر متوهج */
+.heart-border{
+  stroke: #ff0000;
+  stroke-width: 3;
+  fill: transparent;
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  filter: drop-shadow(0 0 10px #ff0000) drop-shadow(0 0 20px #ff0000);
+  animation: draw 3s forwards;
+}
+
+@keyframes draw{
+  to{
+    stroke-dashoffset: 0;
+  }
+}
+
+/* 🦭 EMOJI BACKGROUND */
+.emoji-bg{
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.emoji-bg span{
+  position: absolute;
+  font-size: 2rem;
+  top: -10%;
+  opacity: 0.8;
+  animation: fall linear infinite;
+}
+
+@keyframes fall{
+  from { transform: translateY(-100px); }
+  to { transform: translateY(110vh); }
+}
+
+@keyframes fadeDown{
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📱 MOBILE */
+@media(max-width:600px){
+  .heart-wrapper{
+    width: 170px;
+  }
+
+  h1{
+    font-size: 1.8rem;
+  }
+
+  .message{
+    font-size: 0.95rem;
+  }
+}

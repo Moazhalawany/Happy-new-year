@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 with u>>></title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- خلفية الإيموجي -->
+<div class="emoji-bg" id="emoji-bg"></div>
+
+<div class="container">
+  <h1>🎉 Happy New Year 🎉</h1>
+
+  <!-- قلب بالصورة -->
+  <div class="heart-wrapper">
+    <svg viewBox="0 0 200 180" class="heart-svg">
+      <defs>
+        <clipPath id="heartClip">
+          <path d="
+            M100 170
+            C20 110 0 60 40 35
+            C65 15 100 35 100 55
+            C100 35 135 15 160 35
+            C200 60 180 110 100 170 Z
+          "/>
+        </clipPath>
+      </defs>
+
+      <!-- صورة القلب -->
+      <image
+        href="909BE233-CAE9-4E3F-B645-A6D7559629D8.png"
+        width="200"
+        height="180"
+        clip-path="url(#heartClip)"
+        preserveAspectRatio="xMidYMid slice"
+      />
+
+      <!-- حواف القلب -->
+      <path class="heart-border"
+        d="M100 170 C20 110 0 60 40 35 C65 15 100 35 100 55 C100 35 135 15 160 35 C200 60 180 110 100 170 Z"
+        fill="transparent" stroke="#ff0000" stroke-width="3"/>
+    </svg>
+  </div>
+
+  <!-- الرسالة -->
+  <p class="message">
+    Dear Sarah,<br><br>
+    Happy New Year,<br>
+    actually 2025 was my best year because i have met you in it, i though that people like you don't exist,
+    i am too happy that i can enter 2026 with too much happiness,
+    i just want you to know that you are the best achievement that i did in 2025,
+    you know how to make people feel happy by your kindness, cuteness and your pure innocent personality,
+    you're the only one i am excited to enter 2026 with&lt;3,<br><br>
+    i just hope to see you a great doctor in the near future and i hope so this new year makes you more happy
+    and meet a lot of people who makes you happy too,<br><br>
+    thank you for your existing, thank you for your kindness, thank you for everything you did in 2025,
+    do your best this year and remember that i am always proud of you no matter what,<br><br>
+    Happy New Year Sarsourtyyyy 🦭❤️
+  </p>
+</div>
+
+<script>
+const container = document.getElementById('emoji-bg');
+for(let i = 0; i < 100; i++) {
+  const span = document.createElement('span');
+  span.textContent = '🦭';
+  span.style.left = Math.random() * 100 + '%';
+  span.style.animationDuration = (6 + Math.random() * 6) + 's';
+  container.appendChild(span);
+}
+</script>
+
+</body>
+</html>
